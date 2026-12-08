@@ -122,6 +122,7 @@ To run many calls at once, the [async batch API](https://developer.schooldigger.
 | Method | Best For | Link |
 |--------|----------|------|
 | **API** | Real-time integration into apps and websites | [developer.schooldigger.com](https://developer.schooldigger.com) |
+| **MCP server** | Claude, ChatGPT and other AI assistants (paid plans) | [mcp.schooldigger.com](https://github.com/SchoolDigger/schooldigger-mcp-server) |
 | **Widgets** | No-code embeds for any website | [widgets.schooldigger.com](https://widgets.schooldigger.com) |
 | **AWS Marketplace** | Bulk data download (CSV/tab-delimited) | [AWS Seller Profile](https://aws.amazon.com/marketplace/seller-profile?id=118e43c1-dba6-4716-a1c0-b37d9bc37a37) |
 | **Snowflake Marketplace** | Query in your Snowflake warehouse | [Snowflake Listing](https://app.snowflake.com/marketplace/listing/GZTYZ13NE7HJ5) |
